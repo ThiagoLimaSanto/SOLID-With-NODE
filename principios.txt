@@ -1,0 +1,5 @@
+S -> Single responsability - Toda classe deveria ter somente um motivo para existir/ser modificada
+O -> Open-closed - Toda classe deveria estar fechada para modificacao e aberta para extensao
+L -> Liskov substitution - Toda classe pode ser substituida por outra sem quebrar a funcionalidade
+I -> Interface segregacao - Toda classe deveria ser implementada por uma interface
+D -> Dependancy inversion - Toda classe deveria depender somente de abstratos
